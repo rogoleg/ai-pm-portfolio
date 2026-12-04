@@ -9,7 +9,7 @@ Working artifacts from AI product work: prompt libraries, evaluation harnesses a
 - `case-studies/` — problem → approach → measured result, one folder per feature
 
 ## How I work with AI features
-
+1231232
 1. Define the user job and the failure that actually matters (not “accuracy”).
 2. Write the eval set before writing the prompt.
 3. Treat prompts like code: diff, review, roll back.
